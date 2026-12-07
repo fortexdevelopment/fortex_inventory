@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fortex Inventory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="inv" id="inv" hidden>
+    <div class="shade"></div>
+
+    <div class="top"><div class="brand"><b>F</b>FORTEX DEVELOPMENT</div></div>
+
+    <div class="panels">
+        <section class="panel left" id="panel-player">
+            <div class="p-head">
+                <div class="p-title"><small id="pl-sub"></small><h2 id="pl-title"></h2></div>
+                <div class="chips"><span class="chip cash" id="pl-cash" hidden></span></div>
+            </div>
+            <div class="weight"><span class="w-l" id="pl-wlabel"></span><div class="bar"><i id="pl-wbar"></i></div><span><b id="pl-w"></b> / <span id="pl-wmax"></span> kg</span></div>
+            <div class="grid" id="grid-player"></div>
+        </section>
+
+        <!-- middle: outfit, amount, item card -->
+        <div class="middle">
+            <section class="outfit">
+                <div class="o-head"><small id="of-sub"></small><b id="of-name"></b></div>
+                <div class="o-grid" id="eqs"></div>
+            </section>
+            <div class="amount"><span id="amount-label"></span><input id="amount" type="number" min="0" placeholder="0"></div>
+            <div class="card" id="card" hidden>
+                <h3 id="card-title"></h3>
+                <span class="tag" id="card-tag"></span>
+                <p id="card-desc"></p>
+                <div class="meta" id="card-meta"></div>
+                <div class="actions" id="card-actions"></div>
+            </div>
+        </div>
+
+        <section class="panel right" id="panel-secondary">
+            <div class="p-head">
+                <div class="p-title"><small id="sc-sub"></small><h2 id="sc-title"></h2></div>
+                <div class="chips"><span class="chip key" id="sc-chip"></span></div>
+            </div>
+            <div class="weight"><span class="w-l" id="sc-wlabel"></span><div class="bar"><i id="sc-wbar"></i></div><span><b id="sc-w"></b> / <span id="sc-wmax"></span> kg</span></div>
+            <div class="grid" id="grid-secondary"></div>
+        </section>
+    </div>
+
+    <div class="bottom" id="hints"></div>
+</div>
+
+<!-- dragged item -->
+<div class="ghost" id="ghost" hidden></div>
+
+<!-- hotbar (keys 1-5, shown briefly) -->
+<div class="hotbar" id="hotbar"></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="items.js"></script>
+<script src="script.js"></script>
+<script src="dev.js"></script>
+</body>
+</html>
